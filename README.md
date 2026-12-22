@@ -32,7 +32,7 @@ Mis clases se basan en proyectos: cada estudiante construye su prototipo desde c
 | Año | Competencia | Resultado |
 |---|---|---|
 | 2026 | 🇰🇷 **RoboCup Junior — Incheon, Corea del Sur** | **1.º en Technical Challenge** (Soccer) · **1.º en Póster y Documentación Técnica** (Rescue Line) |
-| 2026 | 🇦🇷 **RoboLiga 2026** | **Campeones.** Rescue Line, Soccer Vision y Rescue Simulation clasificados a **RoboCup 2027 (Alemania)** |
+| 2026 | 🇦🇷 **RoboLiga 2026** | **Campeones.** Rescue Line clasificados a **RoboCup 2027 (Alemania)** |
 | 2025 | 🇧🇷 RoboCup Junior — Salvador, Brasil | Mentor del equipo de Rescue Line |
 | 2024 | 🇹🇷 WRO — Finales internacionales, Turquía | Mentor de equipos del IITA |
 | 2023 | 🇫🇷 **RoboCup — Burdeos, Francia** | **2.º lugar** en Rescue Simulation (mentor) |
